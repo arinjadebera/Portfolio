@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/social-preview.png" alt="Arin Jade portfolio banner" width="100%"></p>
+<p align="center"><img src="assets/social-preview.png" alt="Arin Jade, AI systems engineer building for aviation, aerospace and machine learning; featured AI_FOIS system" width="100%"></p>
 
 <h1 align="center">Arin Jade · Portfolio</h1>
 <p align="center"><b>AI Systems Engineer · Aviation · Aerospace · Machine Learning</b><br>
@@ -35,19 +35,21 @@ A single-page portfolio whose first screen is an animated **solar system**. Ever
   <img src="https://raw.githubusercontent.com/arinjadebera/FDP/main/docs/images/home.png" alt="Flight Delay Prediction home screen" width="49%">
 </p>
 
-**Featured System — AI Flight Operations Intelligence System:** An agentic AI engineering assistant combining RAG, semantic search, LLMs and aerospace knowledge to support maintenance analysis and engineering decision workflows.
+**Featured System — AI Flight Operations Intelligence System (AI_FOIS)**<br>
+An agentic AI engineering assistant combining RAG, semantic search, LLMs and aerospace knowledge to support maintenance analysis and engineering decision workflows. **Deployment:** runs locally.
 
-- **Flight Delay Prediction**: ML pipeline and Streamlit app predicting 15+ minute arrival delays
-- **SkyLog**: full-stack electronic flight logbook (FastAPI, JWT, SQLAlchemy and Streamlit)
-- **Space Vision AI**: in-progress FastAPI image-analysis service using pretrained ImageNet ResNet50 inference
+[GitHub](https://github.com/arinjadebera/AI_FOIS) · [Documentation](https://github.com/arinjadebera/AI_FOIS#readme) · [Demo](https://www.youtube.com/watch?v=JAz5dEgv81w)
 
-The projects share a focus on helping people understand complex aviation, aerospace and scientific systems.
+### Other projects
 
-## Project links
+- **SkyLog** — Completed full-stack electronic flight logbook with authenticated flight records, aircraft management and CSV exports. **Deployment:** runs locally. [GitHub](https://github.com/arinjadebera/SkyLog) · [Documentation](https://github.com/arinjadebera/SkyLog#readme) · [Demo](https://www.youtube.com/watch?v=GSwbT7617To)
+- **Flight Delay Prediction** — Completed machine-learning application estimating whether a U.S. domestic flight will arrive at least 15 minutes late. **Deployment:** runs locally. [GitHub](https://github.com/arinjadebera/FDP) · [Documentation](https://github.com/arinjadebera/FDP#readme) · [Demo](https://youtu.be/VKCQst_4SuU)
+- **Space Vision AI** — In progress. FastAPI/PyTorch image-analysis API currently using pretrained ImageNet ResNet50; Galaxy10 fine-tuning and cloud deployment are not complete. Docker is configured; there is no public source repository or demo yet. Its portfolio card uses a Galaxy10 sample image, not an application screenshot.
+- **Astral GPT** — Local prototype, distinct from the Transformer Language Model. Its public GitHub repository is empty, so source code and a demo are not available. **Deployment:** local prototype; no public deployment.
+- **Transformer Language Model** — Built for text generation; source code, technical documentation and a public demo are not available yet. **Deployment:** local; no public deployment.
+- **AI Note Digitalizer** — In progress; implementation details and a public demo are not available yet. **Deployment:** not deployed.
 
-- [AI Flight Operations Intelligence System — GitHub](https://github.com/arinjadebera/AI_FOIS) · [Demo](https://www.youtube.com/watch?v=JAz5dEgv81w)
-- [SkyLog — GitHub](https://github.com/arinjadebera/SkyLog) · [Demo](https://www.youtube.com/watch?v=GSwbT7617To)
-- [Flight Delay Prediction — GitHub](https://github.com/arinjadebera/FDP) · [Demo](https://youtu.be/VKCQst_4SuU)
+These projects connect aviation, aerospace and scientific discovery through a focus on making complex systems easier to understand.
 
 
 ## Run it locally
@@ -55,8 +57,8 @@ The projects share a focus on helping people understand complex aviation, aerosp
 No build tools needed.
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/arinjadebera/Portfolio.git
+cd Portfolio
 python -m http.server 8000     # then open http://localhost:8000
 ```
 
@@ -64,11 +66,12 @@ or open the folder in VS Code and use the **Live Server** extension.
 
 ## Make it yours
 
-All content lives in one object at the top of [`script.js`](script.js): `DATA`.
+Project, case-study, resume and assistant knowledge lives in the `DATA` object near the top of [`script.js`](script.js). Static page copy and section structure live in [`index.html`](index.html).
 
 | To change | Edit |
 |---|---|
-| Projects, case studies, skills, timeline, education | `DATA.projects`, `DATA.cases`, `DATA.skills`, `DATA.timeline`, `DATA.education` |
+| Featured project, project cards, case studies, skills, timeline, education | `DATA.projects`, `DATA.cases`, `DATA.skills`, `DATA.timeline`, `DATA.education` |
+| Mission, hero and static section copy | `index.html` |
 | Resume text | `DATA.resume` |
 | What Mission Control knows | everything above, plus `DATA.facts` |
 | Project screenshots and social banner | `assets/` and the image URLs in `DATA.projects` |
@@ -95,4 +98,4 @@ All content lives in one object at the top of [`script.js`](script.js): `DATA`.
 
 - Mission Control here is retrieval-based and runs fully in the browser. To plug in a real LLM, replace the answer step in `script.js` with a call to your own backend. Never put an API key in front-end code.
 - Don't commit anything private (phone numbers, ID documents, secrets). Everything in this repo is public once pushed.
-- No license is set yet. Add one if you want others to reuse the code, but keep your photo and personal content out of it.
+- No license is set yet. Add one if you want others to reuse the code, but keep personal content out of it.
