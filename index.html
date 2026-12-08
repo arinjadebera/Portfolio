@@ -27,60 +27,75 @@
   <div id="twinkles"></div>
   <div class="hero-text">
     <h1 class="hero-name">Arin Jade</h1>
-    <p class="hero-role">AI &amp; Software Engineering student · US citizen</p>
-    <p class="hero-tag">Building AI systems for aviation and space. Hover a planet for its name, click to travel there, or just scroll.</p>
+    <p class="hero-role">AI for Aviation &amp; Space • Systems for better-informed decisions</p>
+    <p class="hero-tag">I turn complex data and technical information into tools people can use. US Citizen • Open to Internships • Willing to Relocate</p>
   </div>
   <div id="orbit-layer"></div>
-  <a class="scroll-hint" href="#about">SCROLL ↓</a>
+  <a class="scroll-hint" href="#projects">SCROLL ↓</a>
 </header>
 
 <main>
+<section id="projects"><h2>🚀 Projects</h2>
+  <p class="lead">AI for Aviation &amp; Space</p>
+  <p class="project-intro">These projects connect flight data, aviation operations, and space through one goal: making complex information easier to understand and use.</p>
+  <div id="projectGrid" class="grid"></div></section>
+<section id="skills"><h2>💻 Skills</h2><div id="skillList" class="grid"></div></section>
 <section id="about"><h2>👤 About</h2>
-  <div class="two"><img src="assets/photo.jpg" alt="Arin Jade" onerror="this.outerHTML='<div class=thumb>AJ</div>'">
-  <div><p class="big">I wrote my first Python programs in 2020. I learned HTML and CSS, came back to Python, and kept building until the projects got serious.</p>
-  <p>Today I build AI systems for aviation and space: a RAG system that answers questions from aerospace documents, a flight delay model, and a flight-logging backend. I treat architecture, logging and testing as part of the product, not an afterthought.</p>
-  <p>Aviation, astronomy and space are why I build what I build. My flagship project, Space Vision AI, will combine AI, a backend and Azure cloud deployment.</p>
-  <p class="muted">US citizen · Willing to relocate · Open to internships</p>
-  <div id="stats" class="stats"></div></div></div>
+  <div class="about-copy"><p class="big">I wrote my first Python programs in 2020. I learned HTML and CSS, came back to Python, and kept building until the projects got serious.</p>
+  <p>Since then I've built machine learning systems, Retrieval-Augmented Generation applications, REST APIs, and full-stack aviation software.</p>
+  <p>Aviation, aerospace, and astronomy keep me curious. I use software to explore these domains and make technical information more accessible.</p>
+  <p class="muted">Hyderabad · US citizen · Willing to relocate · Open to internships</p>
+  <div id="stats" class="stats"></div></div>
+  <h3 class="sub">Engineering Philosophy</h3>
+  <p class="philosophy">I enjoy taking complex technical information and turning it into systems people can interact with. Whether that's a machine-learning model predicting flight delays or an AI assistant reasoning over aerospace manuals, I want my software to make difficult information more accessible and help people make better-informed decisions.</p>
   <h3 class="sub">How I work</h3><div id="principles" class="grid"></div>
   <h3 class="sub">Currently building</h3><div id="now" class="grid"></div></section>
 
-<section id="projects"><h2>🚀 Projects</h2><div id="projectGrid" class="grid"></div></section>
-<section id="skills"><h2>💻 Skills</h2><div id="skillList" class="grid"></div></section>
-<section id="cases"><h2>📖 Case Studies</h2><div id="caseList"></div></section>
-<section id="education"><h2>🎓 Education</h2><div id="eduList" class="grid"></div></section>
-<section id="timeline"><h2>📅 Timeline</h2><ol id="timelineList" class="tl"></ol></section>
-<section id="blog"><h2>✍️ Blog</h2><div id="blogGrid" class="grid"></div></section>
-<section id="certs"><h2>🏆 Certifications</h2><div id="certGrid" class="grid"></div></section>
+<section id="vision"><h2>🧭 Vision</h2>
+  <h3>Where I'm Going</h3>
+  <p class="lead">I'm currently building projects in machine learning, generative AI, and aerospace software. My long-term interests include computer vision for astronomy, AI-assisted engineering, and intelligent educational systems.</p>
+</section>
 
+<section id="cases"><h2>🛠️ Behind the Projects</h2>
+  <p class="lead">The thinking behind each build: why it mattered, the engineering challenge, and what I'd explore next.</p>
+  <div id="caseList"></div></section>
 <section id="resume"><h2>📄 Interactive Resume</h2>
   <div class="chips" id="resumeTabs"></div>
   <article id="resumeBody" class="paper"></article>
-  <button class="btn" id="resumeDl">Download resume (PDF)</button>
+  <button class="btn" id="resumeDl">Download / print resume</button>
   <span id="resumeStatus" class="muted"></span></section>
+
+<section id="education"><h2>🎓 Education</h2><div id="eduList" class="grid"></div></section>
+<section id="timeline"><h2>📅 Timeline</h2>
+  <div id="timelineTrack" class="timeline-track">
+    <div id="timelineProgress" class="timeline-progress" aria-hidden="true"></div>
+    <ol id="timelineList" class="tl"></ol>
+  </div>
+</section>
 
 <section id="contact"><h2>📬 Contact</h2>
   <p>Open to software engineering internships and AI engineering opportunities.</p>
-  <p><a href="mailto:arin.jade.b@gmail.com">arin.jade.b@gmail.com</a> · <a href="https://github.com/kamalisribera-pixel/">GitHub</a> · <a href="https://www.linkedin.com/in/kamalisri-bera-642264416/">LinkedIn</a></p>
+  <p><a href="mailto:arinjadebera@gmail.com">arinjadebera@gmail.com</a> · Hyderabad · <a href="https://github.com/arinjadebera/">GitHub</a> · <a href="https://www.linkedin.com/in/arinjadebera/">LinkedIn</a></p>
   <form id="contactForm" class="stack">
     <input name="name" placeholder="Your name" required>
     <input name="email" type="email" placeholder="Your email" required>
     <textarea name="message" rows="5" placeholder="Your message" required></textarea>
     <button class="btn">Send message</button><p id="formMsg" role="status"></p>
   </form></section>
-
-<section id="notelog"><h2>📒 NoteLog</h2>
-  <p class="muted">My Python book and study notes. Read them here or download the PDFs.</p>
-  <div id="docGrid" class="grid"></div></section>
 </main>
-<footer class="legal">Legal name: Kamalisri Bera</footer>
-<dialog id="pdfDlg"><header><strong id="pdfTitle"></strong><span><a id="pdfOpen" target="_blank" rel="noopener">Open in new tab</a> <a id="pdfDl" download>Download</a> <button id="pdfClose" aria-label="Close">×</button></span></header><iframe id="pdfFrame" title="PDF viewer"></iframe></dialog>
+<footer class="legal">Preferred name: <strong>Arin Jade Bera</strong><br>Legal documentation may use <strong>Kamalisri Bera</strong>.</footer>
 
-<button id="chatToggle" aria-label="Mission Control: ask my portfolio">🧑‍🚀</button>
+<button id="chatToggle" aria-label="Ask Arin's portfolio">🧑‍🚀</button>
 <aside id="chat" hidden>
-  <header>🧑‍🚀 Mission Control <button id="chatClose" aria-label="Close">×</button></header>
+  <header>🧑‍🚀 Ask Arin's portfolio <button id="chatClose" aria-label="Close">×</button></header>
+  <div id="chatPrompts" aria-label="Suggested questions">
+    <button type="button" data-prompt="Tell me about AI_FOIS">Tell me about AI_FOIS</button>
+    <button type="button" data-prompt="Explain SkyLog">Explain SkyLog</button>
+    <button type="button" data-prompt="Show ML projects">Show ML projects</button>
+    <button type="button" data-prompt="Contact Arin">Contact Arin</button>
+  </div>
   <div id="chatLog"></div>
-  <form id="chatForm"><input id="chatInput" placeholder="e.g. How does AI_FOIS retrieve context?" autocomplete="off"><button>Send</button></form>
+  <form id="chatForm"><input id="chatInput" placeholder="Ask about projects, skills, or contact" autocomplete="off"><button>Send</button></form>
 </aside>
 <button id="toOrbit">↑ Return to orbit</button>
 <div id="warp"><div class="streaks"></div><div class="approach-text" id="approach-text"></div></div>
