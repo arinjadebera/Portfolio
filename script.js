@@ -483,7 +483,7 @@ const DATA = {
   facts: [
     [
       "About",
-      "Kamalisri Bera is an AI and software engineering student and a US citizen, willing to relocate. She is open to software engineering internships and AI engineering opportunities."
+      "Arin Jade Bera is an AI and software engineering student and a US citizen, willing to relocate. She is open to software engineering internships and AI engineering opportunities."
     ],
     [
       "Contact",
@@ -822,7 +822,7 @@ drawResume();
 addEventListener("beforeprint", () => {
   html(
     $("#resumeBody"),
-    `<h2>Kamalisri Bera</h2><p>kamalisribera@gmail.com · github.com/kamalisribera-pixel · linkedin.com/in/kamalisri-bera-642264416</p>${tabs
+    `<h2>Arin Jade Bera</h2><p>kamalisribera@gmail.com · github.com/kamalisribera-pixel · linkedin.com/in/kamalisri-bera-642264416</p>${tabs
       .map((key) => `<h3>${key}</h3>${DATA.resume[key]}`)
       .join("")}`
   );
@@ -1001,7 +1001,7 @@ $("#chatToggle").onclick = () => {
   $("#chat").hidden = !$("#chat").hidden;
   if (!log.children.length) {
     say(
-      "Ask about Kamalisri's projects, case studies, skills or resume. Answers are retrieved from this site, with sources."
+      "Ask about Arin Jade Bera's projects, case studies, skills or resume. Answers are retrieved from this site, with sources."
     );
   }
 };
