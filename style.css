@@ -60,6 +60,11 @@ input,textarea{font:inherit;padding:.7rem .9rem;border:1px solid var(--line);bor
 .badge.plan{background:transparent;border:1px solid var(--ice);color:var(--ice)}
 .project-links{display:flex;flex-wrap:wrap;gap:.4rem}.deployment{margin:.8rem 0 0;font-size:.9rem;color:var(--muted)}
 .project-intro{max-width:48rem;margin:.5rem 0 1.4rem;color:var(--muted)}
+.project-subtitle{margin:.25rem 0;color:var(--ice);font-weight:700}
+.featured-project{border-color:var(--accent);background:linear-gradient(120deg,var(--card),rgba(245,165,36,.08));padding:clamp(1.25rem,3vw,2rem)}
+.featured-project h3{font-size:clamp(1.35rem,3vw,2rem);margin:.4rem 0}
+.featured-project .project-links{margin-top:1.2rem}
+.mission-text{max-width:48rem;font-size:1.1rem;line-height:1.8}
 .philosophy{max-width:52rem;border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1rem;font-size:1.05rem}
 .meta{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;margin:.8rem 0;color:var(--muted);font-size:.9rem}.meta b{color:var(--ink)}
 .cs-sec{margin-top:1.4rem}.cs-sec ul{padding-left:1.2rem}.cs-sec h4{margin:0 0 .4rem}
@@ -85,7 +90,8 @@ main{margin:0 auto}
 .hero-text{position:absolute;left:6vw;top:50%;transform:translateY(-50%);z-index:4;max-width:56vw;pointer-events:none}
 .hero-name{font-family:'Orbitron',sans-serif;font-weight:900;font-size:clamp(2.2rem,6vw,5.2rem);line-height:1;margin:0;color:rgba(234,241,247,.94);text-shadow:0 0 40px rgba(77,178,255,.25)}
 .hero-role{margin:.9rem 0 0;font-size:clamp(.95rem,1.3vw,1.25rem);color:var(--blue);letter-spacing:.04em}
-.hero-tag{margin:.5rem 0 0;font-size:clamp(.8rem,1vw,.95rem);color:#8ea0b3;font-style:italic}
+.hero-tag{margin:.5rem 0 0;font-size:clamp(.8rem,1vw,.95rem);color:#8ea0b3;line-height:1.6}
+.hero-availability{margin:.45rem 0 0;font-size:.78rem;color:#8ea0b3;letter-spacing:.04em}
 .scroll-hint{position:absolute;left:50%;bottom:1.4rem;transform:translateX(-50%);z-index:4;color:#8ea0b3;text-decoration:none;font-size:.85rem;letter-spacing:.1em}
 #orbit-layer{position:absolute;inset:0;z-index:3}
 .body{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:.35rem;cursor:pointer;z-index:5;background:none;border:0;padding:0;margin:0;color:inherit;font:inherit;-webkit-tap-highlight-color:transparent}

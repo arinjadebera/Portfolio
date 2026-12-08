@@ -9,11 +9,11 @@ const DATA = {
     { id:"space-vision", code:"SVA", status:"In progress", title:"Space Vision AI", img:"https://raw.githubusercontent.com/henrysky/Galaxy10/master/galaxy10_examples.png", imageAlt:"Galaxy10 DECaLS example classes (Henry Leung and Jo Bovy, 2021); sample data, not an application screenshot.", repo:"", live:"", deployment:"Docker configured; cloud deployment not live",
       desc:"FastAPI/PyTorch service for astronomical image uploads and classification; current inference uses pretrained ImageNet ResNet50.",
       tags:["Python","PyTorch","FastAPI","Docker"], features:["Validated image upload and health endpoints","ImageNet label and confidence responses","Galaxy10 fine-tuning is not active in the API"] },
-    { id:"ai-fois", code:"AI_FOIS", status:"Completed", title:"AI_FOIS", img:FOIS+"home.png", repo:GH+"AI_FOIS", docs:GH+"AI_FOIS#readme", live:"https://www.youtube.com/watch?v=JAz5dEgv81w", deployment:"Running locally",
-      desc:"RAG-based aviation operations platform that retrieves aerospace manuals and supports grounded engineering analysis.",
+    { id:"ai-fois", code:"AI_FOIS", status:"Completed", featured:true, featuredDescription:"An agentic AI engineering assistant combining RAG, semantic search, LLMs, and aerospace knowledge to support maintenance analysis and engineering decision workflows.", title:"AI Flight Operations Intelligence System", subtitle:"Agentic AI • RAG • Aerospace Knowledge Systems", img:FOIS+"home.png", repo:GH+"AI_FOIS", docs:GH+"AI_FOIS#readme", live:"https://www.youtube.com/watch?v=JAz5dEgv81w", deployment:"Running locally",
+      desc:"AI_FOIS is an agentic aviation operations platform that retrieves aerospace manuals and supports grounded engineering analysis.",
       tags:["Python","Streamlit","LangChain","Ollama","ChromaDB","SQLite"],
       features:["Grounded retrieval over aerospace PDFs","Specialized failure-analysis and maintenance workflows","Persistent history and structured reports"] },
-    { id:"skylog", code:"SKYLOG", status:"Completed", title:"SkyLog", img:SKYLOG+"dashboard.png", repo:GH+"SkyLog", docs:GH+"SkyLog#readme", live:"https://www.youtube.com/watch?v=GSwbT7617To", deployment:"Running locally",
+    { id:"skylog", code:"SKYLOG", status:"Completed", title:"SkyLog", subtitle:"Full-stack Aviation Software", img:SKYLOG+"dashboard.png", repo:GH+"SkyLog", docs:GH+"SkyLog#readme", live:"https://www.youtube.com/watch?v=GSwbT7617To", deployment:"Running locally",
       desc:"Full-stack electronic flight logbook for managing aircraft, authenticated flight records, and exports.",
       tags:["FastAPI","Streamlit","SQLAlchemy","JWT","SQLite"], features:["JWT-authenticated flight records","Aircraft and logbook management","CSV export and flight statistics"] },
     { id:"fdp", code:"FDP", status:"Completed", title:"Flight Delay Prediction", img:FDP+"home.png", repo:GH+"FDP", docs:GH+"FDP#readme", live:"https://youtu.be/VKCQst_4SuU", deployment:"Running locally",
@@ -51,7 +51,7 @@ const DATA = {
      tech:[["FastAPI","Provides versioned health and image-analysis endpoints."],["PyTorch / torchvision","Runs pretrained ResNet50 inference; the active model is not Galaxy10-fine-tuned."],["Docker","Container configuration is included for repeatable local runs."]],
      challenges:[["A generic ImageNet model does not provide astronomy-specific classes.","Keep the model limitation explicit and reserve Galaxy10 morphology claims for a fine-tuned, evaluated model."]],
      future:["Fine-tune and evaluate on Galaxy10 DECaLS","Expand automated API tests","Deploy the container to a cloud environment"] },
-   { id:"ai-fois", title:"AI_FOIS: Flight Operations Intelligence System", repo:GH+"AI_FOIS",
+   { id:"ai-fois", title:"AI Flight Operations Intelligence System", repo:GH+"AI_FOIS",
      shots:[FOIS+"home.png"].concat(["Ask_AI_FOIS","failure_analysis","maintenance_advisor","engineering_reports","history"].map(n => FOIS+n+".png")),
      meta:{Status:"Completed",Role:"Design and development",Stack:"Python, Streamlit, LangChain, Ollama, ChromaDB, SQLite"},
      summary:"An agentic AI platform for aerospace engineering. It turns static technical documents into a retrieval pipeline and a set of engineering tools that produce grounded, structured reports.",
@@ -119,8 +119,10 @@ const DATA = {
     ["Currently building","Space Vision AI has an implemented FastAPI image-analysis service using pretrained ImageNet ResNet50 inference. Galaxy10 fine-tuning and cloud deployment remain in progress. The AI Note Digitalizer is also in progress."],
     ["Name","Her preferred name is Arin Jade Bera. Legal documentation may use Kamalisri Bera."],
     ["Interests","Aviation, space, AI, and education. Her projects explore how systems can help people make better-informed decisions."],
+    ["Mission","She is interested in intelligent systems for accuracy-critical domains: aviation, aerospace, and scientific discovery. Her goal is to combine machine learning, software engineering, and domain knowledge to help people understand complex systems and make better decisions."],
     ["Engineering philosophy","She enjoys turning complex technical information into interactive systems that make difficult information more accessible and support better-informed decisions."],
-    ["Vision","She is building in machine learning, generative AI, and aerospace software. Her long-term interests include astronomy computer vision, AI-assisted engineering, and intelligent educational systems."]],
+    ["Engineering approach","She designs systems with clear separation between data, logic, and interfaces; values evaluation, testing, and reproducibility; and applies AI to complex domains such as aviation and aerospace."],
+    ["Engineering direction","Her current focus is building intelligent systems at the intersection of AI, aerospace, and software engineering."]],
   resume: {
     Summary:"<p>AI and software engineering student focused on intelligent systems for aviation and aerospace. Experienced in end-to-end machine learning, generative AI and full-stack applications, including RAG, semantic search, vector databases, REST APIs, authentication and data engineering. Interested in computer vision, AI-assisted engineering and systems that make complex information easier to use.</p>",
     Experience:"<h3>Independent AI & Software Engineering Projects</h3><p class='muted'>March 2026 – Present</p><ul><li>Design and develop modular AI and software systems involving machine learning, RAG, document intelligence and engineering decision support.</li><li>Build AI applications integrating LLMs, semantic retrieval, persistent storage and interactive user interfaces.</li><li>Apply service, repository and agent architecture with modular, testable code.</li><li>Implement integration testing, centralized logging, exception handling and software engineering best practices.</li></ul>",
@@ -137,7 +139,7 @@ const tags = t => t.map(x => `<span class="tag">${x}</span>`).join("");
 const list = a => `<ul>${a.map(x => `<li>${x}</li>`).join("")}</ul>`;
 
 // Nav + scroll spy
-const NAV = [["home","🏠 Home"],["projects","🚀 Projects"],["skills","💻 Skills"],["about","👤 About"],["vision","🧭 Vision"],["cases","🛠️ Behind the Projects"],["resume","📄 Resume"],["education","🎓 Education"],["timeline","📅 Timeline"],["contact","📬 Contact"]];
+const NAV = [["home","🏠 Home"],["featured","⭐ Featured System"],["projects","🚀 Projects"],["skills","💻 Skills"],["about","👤 About"],["mission","🌌 Mission"],["approach","⚙️ Engineering Approach"],["vision","🧭 Vision"],["cases","🛠️ Behind the Projects"],["resume","📄 Resume"],["education","🎓 Education"],["timeline","📅 Timeline"],["contact","📬 Contact"]];
 html($("#navList"), NAV.map(([id,l]) => `<li><a href="#${id}">${l}</a></li>`).join(""));
 $("#menuBtn").onclick = () => $("#nav").classList.toggle("open");
 $("#navList").onclick = e => { const a = e.target.closest("a"); if (!a) return; e.preventDefault(); $("#nav").classList.remove("open");
@@ -160,13 +162,14 @@ fetch("https://api.github.com/users/arinjadebera").then(r => r.json()).then(u =>
 // About
 html($("#principles"), DATA.principles.map(([t,d]) => `<div class="card"><h3>${t}</h3><p>${d}</p></div>`).join(""));
 const hasCase = id => DATA.cases.some(c => c.id === id);
-const hasArchitecture = id => DATA.cases.some(c => c.id === id && c.archNote);
 html($("#now"), DATA.projects.filter(p => !["Completed","Built","Prototype"].includes(p.status)).map(p => `<${hasCase(p.id) ? `a href="#case-${p.id}"` : "div"} class="card"><span class="badge plan">${p.status}</span><h3>${p.title}</h3><p>${p.desc}</p></${hasCase(p.id) ? "a" : "div"}>`).join(""));
+const featuredProject = DATA.projects.find(p => p.featured);
+html($("#featuredProject"), `<article class="card featured-project"><h3>${featuredProject.title}</h3><p class="project-subtitle">${featuredProject.subtitle}</p><p>${featuredProject.featuredDescription}</p><div class="project-links"><a class="btn" href="#case-${featuredProject.id}">View case study</a><a class="btn ghost" href="${featuredProject.live}" target="_blank" rel="noopener">Watch demo</a><a class="btn ghost" href="${featuredProject.repo}" target="_blank" rel="noopener">GitHub</a></div></article>`);
 
 // Projects (evidence: screenshot, repository, case study, optional live demo)
 const thumb = p => p.img ? `<img class="thumb" src="${p.img}" alt="${p.imageAlt || p.title + " screenshot"}" loading="lazy" onerror="this.outerHTML='<div class=thumb>${p.code}</div>'">` : `<div class="thumb">${p.code}</div>`;
-html($("#projectGrid"), DATA.projects.map(p => `<div class="card proj">${thumb(p)}<div><span class="badge ${["Completed","Built"].includes(p.status)?"":"plan"}">${p.status}</span><h3>${p.title}</h3><p>${p.desc}</p>${tags(p.tags)}${p.features.length ? `<ul class="feat">${p.features.map(f => `<li>${f}</li>`).join("")}</ul>` : ""}
-  <div class="project-links">${p.repo ? `<a class="btn ghost" href="${p.repo}" target="_blank" rel="noopener">GitHub</a>` : ""}${p.docs ? `<a class="btn ghost" href="${p.docs}" target="_blank" rel="noopener">Documentation</a>` : ""}${p.live ? `<a class="btn ghost" href="${p.live}" target="_blank" rel="noopener">Demo</a>` : `<span class="project-link muted">Demo not published</span>`}${hasArchitecture(p.id) ? `<a class="btn" href="#case-${p.id}">Architecture</a>` : ""}</div>
+html($("#projectGrid"), DATA.projects.map(p => `<div class="card proj">${thumb(p)}<div><span class="badge ${["Completed","Built"].includes(p.status)?"":"plan"}">${p.status}</span><h3>${p.title}</h3>${p.subtitle ? `<p class="project-subtitle">${p.subtitle}</p>` : ""}<p>${p.desc}</p>${tags(p.tags)}${p.features.length ? `<ul class="feat">${p.features.map(f => `<li>${f}</li>`).join("")}</ul>` : ""}
+  <div class="project-links">${p.repo ? `<a class="btn ghost" href="${p.repo}" target="_blank" rel="noopener">GitHub</a>` : ""}${p.docs ? `<a class="btn ghost" href="${p.docs}" target="_blank" rel="noopener">Documentation</a>` : ""}${p.live ? `<a class="btn ghost" href="${p.live}" target="_blank" rel="noopener">Demo</a>` : `<span class="project-link muted">Demo not published</span>`}${hasCase(p.id) ? `<a class="btn" href="#case-${p.id}">Case Study &amp; Architecture</a>` : ""}</div>
   <p class="deployment"><b>Deployment:</b> ${p.deployment}</p></div></div>`).join(""));
 
 // Skills
@@ -229,7 +232,7 @@ $("#contactForm").onsubmit = e => { e.preventDefault(); const d = Object.fromEnt
 // Portfolio assistant: retrieves passages from this site, then asks Claude when available.
 const strip = h => h.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 const KB = [];
-DATA.projects.forEach(p => KB.push({src:"Project: " + p.title, text:`${p.title}. ${p.desc} Status: ${p.status}. Tech: ${p.tags.join(", ")}. ${p.features.join(". ")}`}));
+DATA.projects.forEach(p => KB.push({src:"Project: " + p.title, text:`${p.title}. ${p.subtitle ? p.subtitle + ". " : ""}${p.featuredDescription ? p.featuredDescription + " " : ""}${p.desc} Status: ${p.status}. Tech: ${p.tags.join(", ")}. ${p.features.join(". ")}`}));
 DATA.cases.forEach(c => { const add = (k, t) => t && KB.push({src:`Case study: ${c.title} (${k})`, text:t});
   add("overview", `${c.title}. ${c.summary} ${Object.entries(c.meta).map(([k,v]) => k + ": " + v).join(". ")}`);
   add("motivation", c.why); add("hardest engineering challenge", c.hardest);
@@ -278,8 +281,11 @@ $("#chatForm").onsubmit = async e => {
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const OBJECTS = [
   {target:"about",label:"About",type:"planet",amp:22,period:20,size:30,hue:"blue"},
+  {target:"mission",label:"Mission",type:"station",amp:24,period:21,size:20},
+  {target:"approach",label:"Engineering Approach",type:"station",amp:25,period:21,size:21},
   {target:"vision",label:"Vision",type:"station",amp:27,period:22,size:22},
   {target:"skills",label:"Skills",type:"planet",amp:31,period:24,size:26,hue:"green"},
+  {target:"featured",label:"Featured System",type:"satellite",amp:36,period:26,size:20},
   {target:"projects",label:"Projects",type:"planet",amp:40,period:28,size:38,hue:"blue"},
   {target:"contact",label:"Contact",type:"planet",amp:49,period:32,size:28,hue:"green"},
   {target:"cases",label:"Behind the Projects",type:"station",amp:58,period:36,size:26},
