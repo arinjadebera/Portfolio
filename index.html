@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kamalisri Bera | AI & Software Engineering</title>
+    <meta
+      name="description"
+      content="AI and software engineering student building RAG and ML systems for aviation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&family=B612+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <button id="menuBtn" aria-label="Toggle menu">☰</button>
+
+    <nav id="nav">
+      <strong class="logo">Arin Jade Bera</strong>
+      <ul id="navList"></ul>
+      <button id="themeBtn">Night / Day</button>
+    </nav>
+
+    <main>
+      <section id="home" class="hero">
+        <p class="muted">AI & Software Engineering student · US citizen</p>
+        <h1>
+          I built AI systems<br />
+          for <span id="typed"></span>
+        </h1>
+        <p class="lead">
+          RAG, machine learning and document intelligence, applied to aviation and
+          aerospace problems.
+        </p>
+        <div>
+          <a class="btn" href="#projects">See my projects</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+        <div id="stats" class="stats"></div>
+      </section>
+
+      <section id="about">
+        <h2>👤 About</h2>
+        <div class="two">
+          <img
+            src="assets/photo.jpg"
+            alt="Kamalisri Bera"
+            onerror="this.outerHTML='<div class=thumb>KB</div>'"
+          />
+          <div>
+            <p class="big">
+              I wrote my first Python programs in 2020. I learned HTML and CSS,
+              came back to Python, and kept building until the projects got
+              serious.
+            </p>
+            <p>
+              Today I built AI systems for aviation and space: a RAG system that
+              answers questions from aerospace documents, a flight delay model,
+              and a flight-logging backend. I treat architecture, logging and
+              testing as part of the product, not an afterthought.
+            </p>
+            <p>
+              Aviation, astronomy and space are why I build what I build. My
+              flagship project, Space Vision AI, will combine AI, a backend and
+              Azure cloud deployment.
+            </p>
+            <p class="muted">US citizen · Willing to relocate · Open to internships</p>
+          </div>
+        </div>
+
+        <h3 class="sub">How I work</h3>
+        <div id="principles" class="grid"></div>
+
+        <h3 class="sub">Currently building</h3>
+        <div id="now" class="grid"></div>
+      </section>
+
+      <section id="projects">
+        <h2>🚀 Projects</h2>
+        <div id="projectGrid" class="grid"></div>
+      </section>
+
+      <section id="skills">
+        <h2>💻 Skills</h2>
+        <div id="skillList" class="grid"></div>
+      </section>
+
+      <section id="cases">
+        <h2>📖 Case Studies</h2>
+        <div id="caseList"></div>
+      </section>
+
+      <section id="education">
+        <h2>🎓 Education</h2>
+        <div id="eduList" class="grid"></div>
+      </section>
+
+      <section id="timeline">
+        <h2>📅 Timeline</h2>
+        <ol id="timelineList" class="tl"></ol>
+      </section>
+
+      <section id="blog">
+        <h2>✍️ Blog</h2>
+        <div id="blogGrid" class="grid"></div>
+      </section>
+
+      <section id="certs">
+        <h2>🏆 Certifications</h2>
+        <div id="certGrid" class="grid"></div>
+      </section>
+
+      <section id="resume">
+        <h2>📄 Interactive Resume</h2>
+        <div class="chips" id="resumeTabs"></div>
+        <article id="resumeBody" class="paper"></article>
+        <button class="btn" onclick="window.print()">Download as PDF</button>
+        <a class="btn ghost" href="assets/resume.pdf" download>
+          Download my PDF resume
+        </a>
+      </section>
+
+      <section id="contact">
+        <h2>📬 Contact</h2>
+        <p>Open to software engineering internships and AI engineering opportunities.</p>
+        <p>
+          <a href="mailto:arinjadebera@gmail.com">arinjadebera@gmail.com</a> ·
+          <a href="https://github.com/arinjadebera/">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/arin-jade-bera/">LinkedIn</a>
+        </p>
+        <form id="contactForm" class="stack">
+          <input name="name" placeholder="Your name" required />
+          <input name="email" type="email" placeholder="Your email" required />
+          <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+          <button class="btn">Send message</button>
+          <p id="formMsg" role="status"></p>
+        </form>
+      </section>
+
+      <section id="notelog">
+        <h2>📒 NoteLog</h2>
+        <p class="muted">
+          My Python book and study notes. Read them here or download the PDFs.
+        </p>
+        <div id="docGrid" class="grid"></div>
+      </section>
+    </main>
+
+    <dialog id="pdfDlg">
+      <header>
+        <strong id="pdfTitle"></strong>
+        <span>
+          <a id="pdfOpen" target="_blank" rel="noopener">Open in new tab</a>
+          <a id="pdfDl" download>Download</a>
+          <button id="pdfClose" aria-label="Close">×</button>
+        </span>
+      </header>
+      <iframe id="pdfFrame" title="PDF viewer"></iframe>
+    </dialog>
+
+    <button id="chatToggle" aria-label="Ask my portfolio">🤖</button>
+
+    <aside id="chat" hidden>
+      <header>
+        Ask my portfolio
+        <button id="chatClose" aria-label="Close">×</button>
+      </header>
+      <div id="chatLog"></div>
+      <form id="chatForm">
+        <input
+          id="chatInput"
+          placeholder="e.g. How does AI_FOIS retrieve context?"
+          autocomplete="off"
+        />
+        <button>Send</button>
+      </form>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
